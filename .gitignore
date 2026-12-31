@@ -1,0 +1,10 @@
+# IDE
+.idea/
+*.iml
+
+# Log artifacts
+error_log.txt
+
+# OS
+.DS_Store
+Thumbs.db
